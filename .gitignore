@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*~
+
+# Generated / local outputs
+out/
+output/
+scratch/
+*.wav
+*.mid
+*.midi
+*.mp3
+*.pdf
+
+# Local secrets
+.env
+*.local
